@@ -1,0 +1,38 @@
+{
+  "dataframe_split": {
+    "columns": [
+      "alcohol",
+      "sulphates",
+      "density",
+      "total_sulfur_dioxide",
+      "volatile_acidity",
+      "citric_acid"
+    ],
+    "data": [
+      [
+        11.2,
+        0.54,
+        0.99402,
+        30.0,
+        0.48,
+        0.09
+      ],
+      [
+        9.1,
+        0.62,
+        0.99747,
+        77.0,
+        0.64,
+        0.27
+      ],
+      [
+        12.5,
+        0.59,
+        0.99356,
+        35.0,
+        0.31,
+        0.34
+      ]
+    ]
+  }
+}

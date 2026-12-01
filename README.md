@@ -11,3 +11,6 @@ databricksmlp04-genie : | Genie Code Agent Mode | Databricks, NL Prompt, ML Work
 
 
 ## Genie Code Agent Mode
+...ci/cd in progress...
+
+![databricksmlp04-genie000.png](./media/databricksmlp04-genie000.png)
